@@ -2,17 +2,23 @@
 ## Tela de Apresentação
 
 Nosso aplicativo inicia com uma tela de apresentação, na qual tem por finalidade informar um pouco mais sobre o objetivo da aplicação, assim fazendo com que os usuários tenham uma prévia do conteúdo que será disponibilizado para ele. 
-- img.
+
+![1](https://github.com/lauracristinee/Projeto-Flutter-Geek/assets/127424225/4bf28c2e-5c30-4175-bb66-9d113afd0eb3)
 
 ***
 ## Tela Inicial
 
 Na tela inicial, o usuário encontrará várias imagens divididas igualmente, cada uma correspondendo a eventos de games e animes que estão acontecendo em São Paulo. Ao clicar em uma dessas imagens, o usuário será direcionado para uma tela com os detalhes do evento, incluindo uma foto, nome, endereço e descrição. Além disso, na tela inicial, haverá dois ícones de navegação: uma "casa", que leva de volta à tela inicial, e um "coração", que leva aos favoritos. O usuário pode acessar a tela de favoritos para visualizar ou remover os eventos favoritados.
 
+![2](https://github.com/lauracristinee/Projeto-Flutter-Geek/assets/127424225/39f8904b-14fe-466c-916f-f05b4905e42c)
+
+
 ***
 ## Tela de Detalhes 
 
 Nessa tela, haverá dois botões: um para comprar o ingresso do evento e outro para favoritar o evento. Se o usuário optar por comprar o ingresso, será redirecionado para o site oficial do evento, onde a compra será feita diretamente com o organizador. Se preferir favoritar o evento em vez de comprar, ao clicar no botão em formato de "estrela", a cor do botão mudará e uma mensagem de alerta aparecerá, indicando que o evento foi adicionado aos favoritos. O botão "favoritar" ainda está em desenvolvimento.
+
+![3](https://github.com/lauracristinee/Projeto-Flutter-Geek/assets/127424225/541dcbb5-1d47-433c-a466-2d1b9e80a752)
 
 ***
 ## Tela de Favoritos
