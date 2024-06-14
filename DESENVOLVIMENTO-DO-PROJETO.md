@@ -1,0 +1,3 @@
+Na construção desse aplicativo, a princípio, levou-se em consideração, as telas de apresentação contendo os eventos "geeks" de São Paulo. 
+De acordo com o protótipo, foram desenvolvidas as telas de apresentação, home (onde há um menu "hambúrguer" e sistema de busca em desenvolvimento", detalhes e favoritos, a parte base do nosso aplicativo.
+Até o momento, foram adicionadas as "Classes" na construção do alicerce da aplicação, utilizada em todas as telas para facilitar a organização.
