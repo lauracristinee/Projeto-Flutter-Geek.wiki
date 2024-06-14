@@ -16,3 +16,7 @@
 
 ### Tela "ver tudo"
 ![image](https://github.com/LenaMenezes/Projeto-Flutter-Geek/assets/127424225/abb5eed0-732d-43d5-b7c8-1a7b921ea6ba)
+
+### Aplicativo rodando
+https://github.com/lauracristinee/Projeto-Flutter-Geek/assets/127424225/186a8374-0740-4f36-8709-7cb551b50ab8
+
