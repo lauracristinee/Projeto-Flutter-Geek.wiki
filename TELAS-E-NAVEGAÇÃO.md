@@ -21,9 +21,10 @@ Nessa tela, haverá dois botões: um para comprar o ingresso do evento e outro p
 ![3](https://github.com/lauracristinee/Projeto-Flutter-Geek/assets/127424225/541dcbb5-1d47-433c-a466-2d1b9e80a752)
 
 ***
-## Tela de Favoritos
+## Tela de Favoritos e Ver tudo
 
-Nessa tela, o usuário pode ter acesso a lista de seus eventos favoritados, onde, se há algum interesse em algum dos eventos propostos, o mesmo poderá salvá-lo para vizualizar.
+Nessa tela, o usuário pode ter acesso a lista de seus eventos favoritados, onde, se há algum interesse em algum dos eventos propostos, o mesmo poderá salvá-lo para vizualizar. Na mesma proposta, há a tela "ver tudo", onde irá conter todos os eventos disponibilizados pela instituição.
+
 
 ***
 ## Tela Inicial (menu hambúrguer)  
@@ -32,6 +33,8 @@ O menu hambúrguer em desenvolvimento, irá conter duas partes. A primeira "Saib
 
 
 
+***
+# Telas em Desenvolvimento (projetos futuros)
 ***
 ## Tela de Configuração de Usuário 
 
@@ -51,4 +54,3 @@ Nesta tela terá três botões: uma de mudar de tema de claro para escuro e vise
 ***
 Esse é o escopo inicial do nosso aplicativo. No decorrer do tempo, podem ocorrer alterações no design ou até mesmo na implementação de novas funcionalidades. 
 
-A principio, foram escolhidas três telas para iniciar nosso projeto: a tela de login, a tela de cadastro e a tela inicial.
