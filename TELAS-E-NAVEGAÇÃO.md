@@ -52,6 +52,8 @@ Nesta tela terá três botões: uma de mudar de tema de claro para escuro e vise
 
 ## Mapa de Navegação
 
+![protótipo (3)](https://github.com/lauracristinee/Projeto-Flutter-Geek/assets/127424225/c8dd347a-c83f-4f4f-ae4d-5c6c3ff86c00)
+
 
 ***
 Esse é o escopo inicial do nosso aplicativo. No decorrer do tempo, podem ocorrer alterações no design ou até mesmo na implementação de novas funcionalidades. 
