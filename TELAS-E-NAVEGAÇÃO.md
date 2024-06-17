@@ -25,6 +25,8 @@ Nessa tela, haverá dois botões: um para comprar o ingresso do evento e outro p
 
 Nessa tela, o usuário pode ter acesso a lista de seus eventos favoritados, onde, se há algum interesse em algum dos eventos propostos, o mesmo poderá salvá-lo para vizualizar. Na mesma proposta, há a tela "ver tudo", onde irá conter todos os eventos disponibilizados pela instituição.
 
+![protótipo (2)](https://github.com/lauracristinee/Projeto-Flutter-Geek/assets/127424225/f22dd153-c0ad-4c55-8cbe-dbb53bd42790)
+
 
 ***
 ## Tela Inicial (menu hambúrguer)  
