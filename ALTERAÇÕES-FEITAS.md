@@ -11,4 +11,5 @@
 ![image](https://github.com/user-attachments/assets/439f5b01-09ce-4a33-851e-b1bb843f1f14)
 
 - Vídeo da funcionalidade:
+https://github.com/user-attachments/assets/a4b85eb1-b0e8-437f-82d5-aa7d927f43d8
 
